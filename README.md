@@ -1,6 +1,6 @@
-# MuseLink client
+# music-network client
 
-Next.js client for MuseLink, a network for artists, producers, and music industry professionals.
+Next.js client for music-network, a network for artists, producers, and music industry professionals.
 
 The API is the separate server repository. This app talks to it with `NEXT_PUBLIC_HTTP_SERVER`.
 
